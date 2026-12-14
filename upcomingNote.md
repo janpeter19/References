@@ -1,3 +1,8 @@
+**Note 2026-11-19** 
+All applications now run with latest OMSimulator 3.0.0.post 214. Exception for application BPL_YEAST_COB_Batch that is dependent on simu('cont') not yet implemented in the module fmu\_expore\_oms for OMSimulator.
+
+
+
 **Note 2026-10-28**
 The following maintenance work has been done. The setup of fmpy notebooks are now done more consistently with "uv pip" and improves the setup speed. Further all setup-files have at the end a clean-up section to delete not necessary variables in the workspace after the fmu_explore class module has been populated with this context information about the application. And that item is now called Application (previously called Adapted). Finally here is progress with using the rudimentary module for OMSimulator and a handful of applications can be run. Good to see that **OMSimulator** handle well also the applications that fmpy has documented problems with! 
 
